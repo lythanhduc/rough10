@@ -1,0 +1,11 @@
+### Additional Download – Electron Windows Executable
+
+The Windows Electron executable is provided separately because of its large file size.
+
+**Installation instructions:**
+1. Download `electron.exe` using the provided link.
+2. Navigate to the project's `electron/node_modules/electron/dist/` directory.
+3. Place the downloaded `electron.exe` inside that directory.
+4. Run the Electron application using the provided instructions.
+
+**Download:** https://drive.google.com/file/d/1VqyQISLbiWxffh0vsgAsC00rlsFODHbD/view?usp=drive_link
