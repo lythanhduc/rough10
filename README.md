@@ -9,8 +9,14 @@ Implement a leaderboard feature that persists across the server using MongoDB as
 Prerequisites & build tools:
 Emscripten - compilation of our game written in C++ to Node.js
 Electron - 
+WebAssembly -
+MongoDB -
+
 
 How to Build & Run:
-Step 1: Installation
-Step 2: Start the server
-Step 3: Start the game
+Step 1: Clone this Github repository to the system
+Step 2: Open a Node command prompt, change directory to server subdirectory located in the game build, enter: node server.js
+Step 3: Open a second Node command prompt, change directory to electron subdirectory in the game build, enter: npm start
+
+Common issues:
+1. Make sure electron is installed within the second Node command prompt, using: npm install --save-dev electron
